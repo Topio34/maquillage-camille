@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Me contacter — Camille Guyon</title>
+<meta name="description" content="Page de contact de Camille Guyon. Démonstration du formulaire de demande ; aucun message n’est envoyé depuis cette version.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Camille Guyon">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Me contacter — Camille Guyon">
+<meta property="og:description" content="Page de contact de Camille Guyon. Démonstration du formulaire de demande ; aucun message n’est envoyé depuis cette version.">
+<script src="assets/js/theme-init.js"></script>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/navigation.js" defer>
+</script>
+</head>
+<body class="piste-c piste-d site-d contact-page">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header wrap">
+<a class="brand" href="index.html">Camille Guyon</a>
+<div class="header-controls"><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">＋</span>
+</button>
+<button type="button" class="theme-toggle" aria-label="Thème Rose taupe poudré" aria-pressed="false" hidden>
+<svg class="theme-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+<svg class="theme-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+</button>
+</div>
+<nav id="navigation" aria-label="Navigation principale">
+<a href="index.html">Accueil</a>
+<div class="nav-services">
+<div class="nav-row">
+<a href="prestations.html">Prestations</a>
+<button type="button" class="categories-toggle" aria-expanded="false" aria-controls="categories" aria-label="Afficher les catégories">⌄</button>
+</div>
+<div id="categories" class="categories">
+<a href="mariage.html">Mariage</a>
+<a href="evenement.html">Événement</a>
+<a href="face-painting.html">Face painting</a>
+<a href="cours.html">Cours d’auto-maquillage</a>
+<a href="professionnel.html">Professionnel</a>
+<a href="bar-a-pochoirs.html">Bar à pochoirs</a>
+</div>
+</div>
+<a href="bar-a-pochoirs.html">Pochoirs</a>
+<a href="portfolio.html">Portfolio</a>
+<a class="nav-contact" href="contact.html">Me contacter</a>
+</nav>
+</header>
+<main id="main">
+<nav class="breadcrumbs wrap" aria-label="Fil d’Ariane">
+<a href="index.html">Accueil</a>
+<span aria-hidden="true">/</span>
+<span aria-current="page">Me contacter</span>
+</nav>
+<section class="contact-layout wrap">
+<div class="contact-intro">
+<h1>Parlons de votre projet</h1>
+<p>Pour un maquillage, un événement, du face painting ou une autre demande.</p>
+<div class="art art-1 contact-media" aria-hidden="true">
+<i>
+</i>
+<b>
+</b>
+<em>
+</em>
+</div>
+</div>
+<div class="contact-form" role="group" aria-label="Vérification locale de la demande">
+<p class="demo-notice" id="demo-notice">Démonstration non opérationnelle pour l’envoi : ce formulaire vérifie uniquement les champs dans votre navigateur. Aucun message n’est envoyé ni enregistré.</p>
+<noscript>
+<p>JavaScript est nécessaire pour vérifier les champs. Aucun envoi n’est possible.</p>
+</noscript>
+<div id="validation-summary" class="validation-summary" tabindex="-1" hidden>
+</div>
+<div class="field">
+<label for="nom">Nom complet <span>(obligatoire)</span>
+</label>
+<input id="nom" type="text" required autocomplete="off">
+</div>
+<div class="field">
+<label for="courriel">Courriel <span>(obligatoire)</span>
+</label>
+<input id="courriel" type="email" required autocomplete="off">
+</div>
+<div class="field">
+<label for="telephone">Téléphone <span>(facultatif)</span>
+</label>
+<input id="telephone" type="tel"  autocomplete="off">
+</div>
+<div class="field">
+<label for="prestation">Prestation <span>(facultatif)</span>
+</label>
+<select id="prestation">
+<option value="">—</option>
+<option>Mariage</option>
+<option>Événement</option>
+<option>Face painting</option>
+<option>Cours d’auto-maquillage</option>
+<option>Professionnel</option>
+<option>Bar à pochoirs</option>
+</select>
+</div>
+<div class="field-pair">
+<div class="field">
+<label for="date">Date <span>(facultatif)</span>
+</label>
+<input id="date" type="date"  autocomplete="off">
+</div>
+<div class="field">
+<label for="lieu">Lieu <span>(facultatif)</span>
+</label>
+<input id="lieu" type="text"  autocomplete="off">
+</div>
+</div>
+<div class="field">
+<label for="message">Message <span>(obligatoire)</span>
+</label>
+<textarea id="message" rows="6" required>
+</textarea>
+</div>
+<button class="button" id="validate-contact" type="button" disabled>Vérifier les champs <span aria-hidden="true">↗</span>
+</button>
+<p id="validation-status" role="status" aria-live="polite">
+</p>
+</div>
+</section>
+</main>
+<footer class="site-footer wrap">
+<div class="footer-identity">
+<a class="brand" href="index.html">Camille Guyon</a>
+<p>Maquilleuse professionnelle</p>
+<p>Occitanie · Paris · Île-de-France</p>
+</div>
+<nav aria-label="Navigation de pied de page">
+<a href="index.html">Accueil</a>
+<a href="prestations.html">Prestations</a>
+<a href="bar-a-pochoirs.html">Pochoirs</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="contact.html">Me contacter</a>
+<a href="mentions-legales.html">Mentions légales</a>
+<a href="confidentialite.html">Confidentialité</a>
+</nav>
+<span>Instagram</span>
+</footer>
+</body>
+</html>
